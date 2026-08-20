@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=EPR1_ChIP_Run154
+#SBATCH --job-name=EPR1_ChIP_Run157
 #SBATCH --partition=batch
 #SBATCH --mail-type=ALL
 #SBATCH --mail-user=vkp41821@uga.edu
@@ -7,8 +7,8 @@
 #SBATCH --cpus-per-task=24
 #SBATCH --mem=100gb
 #SBATCH --time=20:00:00
-#SBATCH --output=../EPR1_ChIP_Run154.%j.out
-#SBATCH --error=../EPR1_ChIP_Run154.%j.err
+#SBATCH --output=../EPR1_ChIP_Run157.%j.out
+#SBATCH --error=../EPR1_ChIP_Run157.%j.err
 
 cd $SLURM_SUBMIT_DIR
 
