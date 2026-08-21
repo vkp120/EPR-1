@@ -11,7 +11,7 @@ FASTQ="/scratch/vkp41821/EPR1/Run157/FastqFiles"
 
 #Name of Output directory. This will be created one directory above the folder you run the MapCutAndRun.sh script from.
 
-OutputFolderName="/lustre2/scratch/vkp41821/EPR1/Run157"
+OutputFolderName="/scratch/vkp41821/EPR1/Run157"
 
 
 
